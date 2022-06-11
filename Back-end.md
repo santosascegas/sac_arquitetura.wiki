@@ -23,19 +23,19 @@ Listagem de todos os pontos de acesso da API:
 |/agenda/$id         | GET     |Retorna uma determinada data baseada no $id       | Público  |
 |/agenda             | POST    |Insere uma nova data para um trajeto              | Privado  |
 |/agenda             | PUT     |Atualiza um data na agenda                        | Privado  |
-|/agenda/$id         | DELETE  |Delete uma data na agenda                         | Privado  |
+|/agenda/$id         | DELETE  |Deleta uma data na agenda                         | Privado  |
 |/agenda/status      | GET     |Lista todas as datas disponiveis na agenda        | Público  |
 |/agenda/            | GET     |Lista todas as datas na agenda                    | Privado  |
 |/agendamento/       | GET     |Lista todos os agendamentos                       | Privado  |
 |/agendamento/$id    | GET     |Retorna um determinado agendamento baseado no $id | Privado  |
 |/agendamento/novo   | POST    |Cria um novo agendamento                          | Público  |
 |/agendamento/$id    | PUT     |Atualiza um agendamento existente                 | Privado  |
-|/agendamento/$id    | DELETE  |Delete um agendamento                             | Privado  |
+|/agendamento/$id    | DELETE  |Deleta um agendamento                             | Privado  |
 |/postagem/          | POST    |Insere uma nova postagem                          | Público  |
 |/postagem/todos     | GET     |Retorna todos os posts públicos                   | Público  |
 |/postagem/todos_adm | GET     |Retorna todos os posts                            | Privado  |
 |/postagem/$id       | PUT     |Atualiza um post                                  | Privado  |
-|/postagem/$id       | DELETE  |Delete um post                                    | Privado  |
+|/postagem/$id       | DELETE  |Deleta um post                                    | Privado  |
 |/fale-conosco/      | POST    |Envia um email para a administração               | Público  |
 |/files/             | POST    |Faz o upload de um arquivo                        | Privado  |
 |/files/$id          | GET     |Retorna um arquivo baseado no $id                 | Privado  |
