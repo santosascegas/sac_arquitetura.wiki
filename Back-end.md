@@ -1,8 +1,5 @@
 O backend do Santos às Cegas é uma API desenvolvida em cima do Spring Boot.
 
-# O Projeto
-O Santos às Cegas com a parceria da Coordenadoria de Defesa de Políticas para Pessoas com Deficiência, da cidade de Santos/SP, propõe a realização de trajetos com bicicleta triciclo tandem (dupla) pela ciclovia da orla da praia, com paradas culturais e sensoriais em monumentos e locais públicos. O projeto atinge pessoas com deficiência visual e outras interessadas nos temas relacionados à inclusão, educação e patrimônio cultural.
-
 # Tecnologias
 Para o desenvolvimento desta API foi usada as seguintes tecnologias:
 * Amazon Corretto 17 OpenJDK
