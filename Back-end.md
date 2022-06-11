@@ -16,23 +16,16 @@ Para rodar a API será necessário algumas configurações, sendo elas:
     * Após a configuração do MailDev como descrito na pagina do GitHub deles, insira o usuario e a senha configurada no arquivo `src/main/resources/application.yaml` no trecho `mail`.
 2. Configure também, o servidor SQL que nesse caso é o MySQL no arquivo `src/main/resources/application.yaml` no trecho `spring -> datasource`.
 
-# Classes
-* [Post]()
-* [FileStorage]()
-* [Email]()
-* [Appointment]()
-* [Agenda]()
-
 # Endpoints
 Listagem de todos os pontos de acesso da API:
 | Endpoint           | Tipo    | Descrição                                        |  Acesso  |
 |--------------------|:-------:|--------------------------------------------------|:--------:|
-|/agenda/            | GET     |Lista todas as datas disponiveis para um trajeto  | Público  |
 |/agenda/$id         | GET     |Retorna uma determinada data baseada no $id       | Público  |
 |/agenda             | POST    |Insere uma nova data para um trajeto              | Privado  |
 |/agenda             | PUT     |Atualiza um data na agenda                        | Privado  |
 |/agenda/$id         | DELETE  |Delete uma data na agenda                         | Privado  |
-|/agenda/disp        | GET     |Lista todas as datas disponiveis na agenda        | Público  |
+|/agenda/status      | GET     |Lista todas as datas disponiveis na agenda        | Público  |
+|/agenda/            | GET     |Lista todas as datas na agenda                    | Privado  |
 |/agendamento/       | GET     |Lista todos os agendamentos                       | Privado  |
 |/agendamento/$id    | GET     |Retorna um determinado agendamento baseado no $id | Privado  |
 |/agendamento/novo   | POST    |Cria um novo agendamento                          | Público  |
@@ -46,7 +39,10 @@ Listagem de todos os pontos de acesso da API:
 |/fale-conosco/      | POST    |Envia um email para a administração               | Público  |
 |/files/             | POST    |Faz o upload de um arquivo                        | Privado  |
 |/files/$id          | GET     |Retorna um arquivo baseado no $id                 | Privado  |
-|/register           | POST    |Registra um novo usuario                          | Privado  |
+|/api/user/save      | POST    |Registra um novo usuario                          | Privado  |
+|/api/token/refresh  | GET     |Atualiza o token de acesso do usuário             | Público  |
+|/api/users          | GET     |Retorna todos os usuários                         | Privado  |
+|/api/user/$username | GET     |Retorna um usuário específico                     | Privado  |
 
-* O endpoint `/register` está desativado, pois só existe um único usuário(o administrador).
+* O endpoint `/api/user/save` está desativado, pois só existe um único usuário(o administrador).
 * Os endpoints `/files/` e `/files/$id` são privados porque o usuário só envia arquivos para o servidor através do `/postagem/`, e o mesmo já faz o tratamento desses arquivos.
