@@ -79,3 +79,18 @@ O próposito dessa classe é gerenciar a área de postagens do site, permitindo 
 > * O símbolo `@` faz referência a outra classe.
 
 Em cada post existe dois campos para arquivos, sendo eles `image` e o `audio`, ambos são opcionais. Quando um post é criado ele cria duas entradas na tabela do [`@FileStorage`](), uma para o audio e outra para a foto, mesmo se os campos foram deixados vazios. A tabela Post guarda apenas os id's da tabela `file_storage`.
+
+# Contact
+Esta classe é responsável por gerenciar a página de contato. Permitindo o usuário entrar em contato com a administração do Santos às Cegas.
+
+## Estrutura
+| Campo         |Descrição                                      | Tipo         | Auto-inserido |
+|---------------|-----------------------------------------------|--------------|:-------------:|
+|id             |Número de identificação do agendamento         | Long         | Sim           |
+|name           |Nome do usuário                                | String       | Não           |
+|email          |Email do usuário                               | String       | Não           |
+|phone          |Telefone do usuário                            | String       | Não           |
+|subject        |Assunto                                        | String       | Não           |
+|message        |Mensagem para à administração                  | String       | Não           |
+
+Esta classe usa o EmailService para enviar o email usando o template `src/main/resources/templates/clientContact.html`
