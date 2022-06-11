@@ -17,3 +17,8 @@
 |---------------|-------------------------------------------------------------------------|:-------------:|
 |NF1         | O sistema só deve permitir para o usuário final as postagens públicas      | Segurança     |
 |NF2         | Apenas o administrador deverá ser capaz de alterar uma postagem            | Segurança     |
+
+# Modelo EAP
+O modelo EAP decompõe o escopo do projeto em partes menores e mais facilmente gerenciáveis.
+
+![Modelo EAP](https://raw.githubusercontent.com/santosascegas/sac_arquitetura/main/images/EAP.png "Modelo EAP")
