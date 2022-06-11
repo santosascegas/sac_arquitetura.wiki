@@ -58,3 +58,24 @@ O próposito dessa classe é gerenciar o upload de arquivos.
 * O campo `description` é usado para armazenar alguma descrição do arquivo para ser usada como acessibilidade com o parâmetro `alt` do HTML.
 
 Todos os arquivos são salvos em disco na raiz do projeto `uploads/`.
+
+# Classe: Post
+O próposito dessa classe é gerenciar a área de postagens do site, permitindo assim que os usuários expressem suas opniões acerca dos trajetos.
+
+## Estrutura
+| Campo         |Descrição                                      | Tipo         | Auto-inserido |
+|---------------|-----------------------------------------------|--------------|:-------------:|
+|id             |Número de identificação do post                | Long         | Sim           |
+|name           |Nome do usuário                                | String       | Não           |
+|phone          |Telefone do usuário                            | String       | Não           |
+|created_at     |Data de criação do post                        | Date         | Sim           |
+|isActive       |Indica se o post é público ou não              | Boolean      | Sim           |
+|message        |Relato escrito sobre a experiência do usuário  | Boolean      | Não           |
+|image          |Foto do usuário no trajeto                     | @FileStorage | Não           |
+|audio          |Relato via audio do usuário                    | @FileStorage | Não           |
+|question_1     |Resposta da questão 1 do formulário            | Boolean      | Não           |
+|question_2     |Resposta da questão 2 do formulário            | Boolean      | Não           |
+
+> * O símbolo `@` faz referência a outra classe.
+
+Em cada post existe dois campos para arquivos, sendo eles `image` e o `audio`, ambos são opcionais. Quando um post é criado ele cria duas entradas na tabela do [`@FileStorage`](), uma para o audio e outra para a foto, mesmo se os campos foram deixados vazios. A tabela Post guarda apenas os id's da tabela `file_storage`.
