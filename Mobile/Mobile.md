@@ -1,4 +1,3 @@
-# Mobile
 Descrição das tecnologias utilizadas no aplicativo *mobile*, telas e testes.
 
 ## Tópicos
