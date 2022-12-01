@@ -1,5 +1,3 @@
-# Trajeto
-
 O Menu _Trajeto_ foi desenvolvido para mostrar para os Usuários quais são os Pontos Turísticos, Praças e Monumentos que os participantes do Passeio irão conhecer.
 
 Dentro desse Menu, temos mais de **12** lugares que serão visitados pelos Participantes do Trajeto. 
