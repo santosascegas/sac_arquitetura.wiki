@@ -1,5 +1,3 @@
-# Contato
-
 O Menu em questão será para os Usuários que tiverem alguma dúvida em específico porém a mesma não se encontra no Menu _Dúvidas_. O usuário irá acessar o Menu e encontrará o seguinte formulário a ser preenchido:
 
 ![Página Contato](https://raw.githubusercontent.com/santosascegas/sac_arquitetura/main/images/mobile/imagem_fale_conosco.png "Página contendo um formulário para contato com administrador do Santos às Cegas.")
