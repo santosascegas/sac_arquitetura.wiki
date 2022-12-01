@@ -1,4 +1,3 @@
-# Tecnologias e Ferramentas
 Descrição das ferramentas utilizadas para criar o aplicativo mobile.
 
 ## Tecnologias
