@@ -1,5 +1,3 @@
-# Início
-
 O Menu inicial da Aplicação serve para o Usuário se localizar dentro do Aplicativo. O Menu Inicial é usado como uma página de Home, onde se encontram duas informações importantes sobre o Projeto, como por exemplo:
 
 ## Agendamento
