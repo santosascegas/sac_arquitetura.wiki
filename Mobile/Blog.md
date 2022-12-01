@@ -1,5 +1,3 @@
-# Blog
-
 Como o próprio nome diz, o Menu _Blog_ tem como objetivo ser uma _timeline_ de postagens para as pessoas que gostam de acompanhar fotos e declarações sobre os passeios realizados.
 
 Todas as pessoas que realizam o trajeto, algumas horas ao final do término do mesmo, recebem um E-mail com o Link. Esse link direcionará o usuário para uma Pesquisa de perguntas e respostas. Pesquisa essa que o usuário também poderá inserir anexos, que geralmente são fotos dos participantes em algum ponto turístico ou monumento da Cidade de Santos.
