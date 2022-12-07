@@ -13,3 +13,5 @@ O documento com as descrições dos testes estão disponíveis no link a seguir:
 
 Testes de acessibilidade utilizando o Google Talkback:
 [Video](https://drive.google.com/file/d/1-cGfe0_U7kgXvlLvOYdZWte00vHjvMP3/view?usp=sharing "Vídeo contendo os testes de acessibilidade utilizando Google Talkback")
+
+Testes do postman: [Testes do postman](https://documenter.getpostman.com/view/15784948/2s7YYx41vm)
