@@ -9,6 +9,7 @@
 - [Mobile](https://github.com/santosascegas/sac_arquitetura/wiki/Mobile)
   - [Tecnologias e Ferramentas](https://github.com/santosascegas/sac_arquitetura/wiki/Tecnologias-e-Ferramentas)
   - [Menus](https://github.com/santosascegas/sac_arquitetura/wiki/Menus)
+  - [Testes](https://github.com/santosascegas/sac_arquitetura/wiki/Testes)
   - Telas
     - [Início](https://github.com/santosascegas/sac_arquitetura/wiki/Início)
     - [Trajeto](https://github.com/santosascegas/sac_arquitetura/wiki/Trajeto)
